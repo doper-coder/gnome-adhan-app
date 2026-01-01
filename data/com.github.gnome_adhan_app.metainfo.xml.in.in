@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>@APPLICATION_ID@</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Adhan</name>
+  <summary>Islamic prayer times and notifications</summary>
+  <description>
+    <p>
+      Adhan is a GNOME application that displays Islamic prayer times based on your location
+      and sends notifications when it's time to pray.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Automatic prayer time calculation based on location</li>
+      <li>Desktop notifications for each prayer</li>
+      <li>Multiple calculation methods supported</li>
+      <li>Beautiful, native GNOME interface</li>
+    </ul>
+  </description>
+  <url type="homepage">@PROJECT_URL@</url>
+  <url type="bugtracker">@BUGTRACKER_URL@</url>
+  <developer_name>Your Name</developer_name>
+  <launchable type="desktop-id">@APPLICATION_ID@.desktop</launchable>
+  <provides>
+    <binary>gnome-adhan-app</binary>
+  </provides>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <recommends>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>touch</control>
+  </recommends>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="0.1.0" date="2025-12-23">
+      <description>
+        <p>Initial release</p>
+      </description>
+    </release>
+  </releases>
+</component>

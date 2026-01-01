@@ -1,0 +1,6 @@
+data/com.github.gnome_adhan_app.desktop.in.in
+data/com.github.gnome_adhan_app.metainfo.xml.in.in
+data/com.github.gnome_adhan_app.gschema.xml
+src/main.py
+src/window.py
+src/preferences.py

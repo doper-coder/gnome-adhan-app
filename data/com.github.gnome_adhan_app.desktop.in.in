@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Adhan
+Comment=Islamic prayer times and notifications
+Exec=gnome-adhan-app
+Icon=@APPLICATION_ID@
+Terminal=false
+Type=Application
+Categories=GTK;Utility;
+StartupNotify=true
+X-GNOME-UsesNotifications=true

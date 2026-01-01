@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="com.github.gnome_adhan_app" path="/com/github/gnome-adhan-app/">
+    <key name="latitude" type="d">
+      <default>21.3891</default>
+      <summary>Latitude</summary>
+      <description>The latitude of the user's location</description>
+    </key>
+    <key name="longitude" type="d">
+      <default>39.8579</default>
+      <summary>Longitude</summary>
+      <description>The longitude of the user's location</description>
+    </key>
+    <key name="calculation-method" type="s">
+      <default>'MWL'</default>
+      <summary>Calculation Method</summary>
+      <description>The method used to calculate prayer times (MWL, ISNA, Egypt, Makkah, Karachi, Tehran, Jafari)</description>
+    </key>
+    <key name="notifications-enabled" type="b">
+      <default>true</default>
+      <summary>Enable Notifications</summary>
+      <description>Whether to show notifications for prayer times</description>
+    </key>
+    <key name="notification-minutes-before" type="i">
+      <default>5</default>
+      <summary>Notification Time</summary>
+      <description>Minutes before prayer time to show notification</description>
+    </key>
+    <key name="window-width" type="i">
+      <default>600</default>
+      <summary>Window Width</summary>
+      <description>The width of the application window</description>
+    </key>
+    <key name="window-height" type="i">
+      <default>500</default>
+      <summary>Window Height</summary>
+      <description>The height of the application window</description>
+    </key>
+    <key name="window-maximized" type="b">
+      <default>false</default>
+      <summary>Window Maximized</summary>
+      <description>Whether the window is maximized</description>
+    </key>
+  </schema>
+</schemalist>
