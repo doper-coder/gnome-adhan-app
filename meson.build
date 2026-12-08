@@ -10,8 +10,8 @@ gnome = import('gnome')
 py_installation = python.find_installation('python3')
 
 # Project information
-PROJECT_URL = 'https://github.com/yourusername/gnome-adhan-app'
-BUGTRACKER_URL = 'https://github.com/yourusername/gnome-adhan-app/issues'
+PROJECT_URL = 'https://github.com/doper-coder/gnome-adhan-app'
+BUGTRACKER_URL = 'https://github.com/doper-coder/gnome-adhan-app/issues'
 
 APPLICATION_ID = 'com.github.gnome_adhan_app'
 PACKAGE_URL = PROJECT_URL
